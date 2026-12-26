@@ -1,9 +1,9 @@
 # Wishlist Addon for Real Estate Manager
-<p>Its an addon for <a href="https://webcodingplace.com/real-estate-manager-wordpress-plugin/">Real Estate Manager</a> to let your visitors to add properties to wishlist and then bulk contact their agents.</p>
+<p>Its an addon for <a href="https://wp-rem.com/">Real Estate Manager</a> to let your visitors to add properties to wishlist and then bulk contact their agents.</p>
 
 <h2 id="item-description__quick-links">Quick Links</h2>
 <ul>
-	<li><a href="https://kb.webcodingplace.com/real-estate-manager/wish-list-addon/">Documentation</a></li>
+	<li><a href="https://wp-rem.com/addons/rem-wish-list/">Documentation</a></li>
 </ul>
 <h2>Shortcodes</h2>
 <ul>
@@ -13,7 +13,7 @@
 </ul>
 <h2 id="item-description__changelog">Changelog</h2>
 
-= 2.4 – 24 December 26 =
+= 2.4 – 26 December 26 =
 - Feature Added: Property cards layout for the wishlist page, with photo, price, key facts and agent. The table stays the default. Change it in Settings > Wishlist or with [rem_wishlist layout="cards"]
 - Feature Added: Small message with Undo after adding or removing a property. The popup is still available in Settings > Wishlist
 - Feature Added: Shortcode [rem_wishlist_count] with a heart and the number of saved properties
