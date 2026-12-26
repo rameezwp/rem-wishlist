@@ -3,8 +3,8 @@ Contributors: Rameez_Iqbal
 Donate link: https://www.paypal.me/webcodingplace
 Tags: real estate, property, listings,  wp property, realty, real estate manager, properties, listing, wpml, property management system, wordpress real estate, real estate CMS, wp real estate, wp agent, German, Spanish, Russian, Arabic, Czech, Persian, Greek, Danish
 Requires at least: 3.5
-Tested up to: 7.0
-Stable tag: 2.3
+Tested up to: 7.2
+Stable tag: 2.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -15,6 +15,28 @@ Add listings into wishlist and bulk contact
 Add listings into wishlist and bulk contact
 
 == Changelog ==
+
+= 2.4 – 26 December 26 =
+- Feature Added: Property cards layout for the wishlist page, with photo, price, key facts and agent. The table stays the default. Change it in Settings > Wishlist or with [rem_wishlist layout="cards"]
+- Feature Added: Small message with Undo after adding or removing a property. The popup is still available in Settings > Wishlist
+- Feature Added: Shortcode [rem_wishlist_count] with a heart and the number of saved properties
+- Feature Added: Select all properties. All properties are now selected when the page opens
+- Feature Added: Friendly empty page with a button to browse properties, in the cards layout
+- Feature Added: Templates can be changed in the child theme, in the folder rem/wishlist
+- Enhancement: Logged in users see their saved hearts on every device
+- Enhancement: Hearts are also marked in search results that load without a page refresh
+- Enhancement: Labels, keyboard support and one clear result message in the cards layout
+- Enhancement: Colors follow the main color in the Real Estate Manager settings
+- Enhancement: One request less on every page
+- POT updated
+- Bug Fixed: The inquiry email had no property link and no contact details when the email markup setting was empty
+- Bug Fixed: Placeholders with more than one word were cut
+- Bug Fixed: Hearts did not work when the wishlist had properties saved as text and numbers
+- Bug Fixed: Hearts on property cards were too small on single property pages
+- Bug Fixed: Buttons keep their color on hover in themes such as Hello Elementor
+- Bug Fixed: The table stayed on screen when all saved properties were deleted from the site
+- Security: The inquiry form only writes to agents of published properties, and saving the wishlist to a profile is checked
+- Developers: Filter rem_wishlist_card_facts
 
 = 2.3 – 29 June 26 =
 - Feature Added: Wishlist button design enhancements

@@ -1,7 +1,7 @@
 <tr>
 	<td>
 		<label class="product-check-label">
-			<input type='checkbox' class='property-check' value='<?php echo esc_attr($property->ID); ?>'>
+			<input type='checkbox' checked class='property-check' aria-label="<?php echo esc_attr( $property->post_title ); ?>" value='<?php echo esc_attr($property->ID); ?>'>
 			<span class='checkmark'></span>
 		</label>
 	</td>
@@ -14,7 +14,7 @@
 
 	<?php if (in_array("property_title", $fields)) { ?>
 		<td>
-			<a href="<?php echo get_the_permalink($property->ID); ?>"><?php echo esc_attr($property->post_title); ?></a>
+			<a href="<?php echo esc_url( get_permalink($property->ID) ); ?>"><?php echo esc_html($property->post_title); ?></a>
 		</td>
 	<?php } ?>
 

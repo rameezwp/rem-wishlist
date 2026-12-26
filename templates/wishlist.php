@@ -1,10 +1,13 @@
-<div class="ich-settings-main-wrap wishlist-box">
+<div class="ich-settings-main-wrap wishlist-box" data-layout="table" data-browse="<?php echo esc_url( $browse_url ); ?>">
 	<div id="wishlist-wrap">
 		<div class="table-responsive property-list">
 			<table class="table rem-wishlist-table">
 			  <thead>
 				<tr>
-					<th></th>
+					<th><label class="product-check-label" title="<?php esc_attr_e( 'Select all', 'rem-wishlist' ); ?>">
+						<input type="checkbox" class="rem-wl-all" checked aria-label="<?php esc_attr_e( 'Select all', 'rem-wishlist' ); ?>">
+						<span class="checkmark"></span>
+					</label></th>
 					
 					<?php if (in_array("thumbnail", $fields)) { ?>
 						<th><?php _e( 'Thumbnail', "rem-wishlist" ); ?></th>
@@ -35,28 +38,28 @@
 		</div>
 	</div>
 	<div class="wishlist-msg">
-		<h2 class="text-center"><?php echo rem_get_option( "wl_inquiry_heading", "Contact Agents"); ?></h2>
+		<h2 class="text-center"><?php echo esc_html( rem_get_option( "wl_inquiry_heading", "Contact Agents") ); ?></h2>
 		<input type="hidden" class="ajaxurl" value="<?php echo admin_url('admin-ajax.php') ?>">
 		<form class="form-horizontal rem-wishlist-inquiry-frm">
 			<input type="hidden" name="action" value="rem_wishlist_properties_inquiry">
 		  <div class="form-group">
 		    <div class="col-sm-12">
-		      <input type="text" class="form-control" name="client_name"  placeholder=<?php _e( 'Name', "rem-wishlist" ); ?> required>
+		      <input type="text" class="form-control" name="client_name"  placeholder="<?php esc_attr_e( 'Name', 'rem-wishlist' ); ?>" required>
 		    </div>
 		  </div>
 		  <div class="form-group">
 		    <div class="col-sm-12">
-		      <input type="email" class="form-control" name="client_email" placeholder=<?php _e( 'Email', "rem-wishlist" ); ?> required>
+		      <input type="email" class="form-control" name="client_email" placeholder="<?php esc_attr_e( 'Email', 'rem-wishlist' ); ?>" required>
 		    </div>
 		  </div>
 		  <div class="form-group">
 		    <div class="col-sm-12">
-		      <input type="tel" class="form-control" name="client_phone" placeholder=<?php _e( 'Phone No.', "rem-wishlist" ); ?> >
+		      <input type="tel" class="form-control" name="client_phone" placeholder="<?php esc_attr_e( 'Phone No.', 'rem-wishlist' ); ?>" >
 		    </div>
 		  </div>
 		  <div class="form-group">
 		    <div class=" col-sm-12">
-		      <textarea class="form-control" rows="3" name="message" placeholder=<?php _e( 'Message', "rem-wishlist" ); ?> required></textarea>
+		      <textarea class="form-control" rows="3" name="message" placeholder="<?php esc_attr_e( 'Message', 'rem-wishlist' ); ?>" required></textarea>
 		    </div>
 		  </div>
 		  <div class="form-group">
@@ -66,6 +69,6 @@
 		    </div>
 		  </div>
 		</form>
-		<div class="responce-mesages"></div>
+		<div class="responce-mesages" role="status"></div>
 	</div>
 </div>

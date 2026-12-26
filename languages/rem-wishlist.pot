@@ -1,258 +1,221 @@
-#, fuzzy
+# Copyright (C) WebCodingPlace
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"Project-Id-Version: REM - Wishlist\n"
-"POT-Creation-Date: 2020-10-08 12:48+0500\n"
-"PO-Revision-Date: 2020-10-08 12:47+0500\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"Project-Id-Version: REM - Wishlist 2.4\n"
+"POT-Creation-Date: 2026-12-24T15:00:00+05:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.4.1\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: rem-add-to-wishlist.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"X-Domain: rem-wishlist\n"
 
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:54
-msgid "View details"
+#: rem-wishlist.php:156
+msgid "Favorites"
 msgstr ""
 
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:77
-#, php-format
-msgid "More information about %s"
+#: rem-wishlist.php:199
+#: templates/wishlist-cards.php:36
+msgid "Browse properties"
 msgstr ""
 
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:128
-msgid "Check for updates"
+#: rem-wishlist.php:200
+msgid "Undo"
 msgstr ""
 
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:213
-#, php-format
-msgctxt "the plugin title"
-msgid "The %s plugin is up to date."
-msgstr ""
-
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:215
-#, php-format
-msgctxt "the plugin title"
-msgid "A new version of the %s plugin is available."
-msgstr ""
-
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:217
-#, php-format
-msgctxt "the plugin title"
-msgid "Could not determine if updates are available for %s."
-msgstr ""
-
-#: lib/plugin-update-checker/Puc/v4p9/Plugin/Ui.php:223
-#, php-format
-msgid "Unknown update checker status \"%s\""
-msgstr ""
-
-#: lib/plugin-update-checker/Puc/v4p9/Vcs/PluginUpdateChecker.php:98
-msgid "There is no changelog available."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:204
-msgid "Sorry, you are not allowed to access this page."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:251
-msgid "Theme License - "
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:406
-msgid ""
-"Unexpected Error! The query to retrieve the license data returned a "
-"malformed response."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:424
-msgid "The license is already in use for this domain."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:427
-msgid ""
-"The license has reached the maximum number of activations and cannot be "
-"activated for this domain."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:433
-msgid "The license is already inactive for this domain."
-msgstr ""
-
-#. translators: the license expiry date
-#: lib/wp-package-updater/class-wp-package-updater.php:444
-#, php-format
-msgid "The license expired on %s and needs to be renewed to be updated."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:448
-msgid "The license expired and needs to be renewed to be updated."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:454
-msgid ""
-"The license is blocked and cannot be updated anymore. Please use another "
-"license key."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:460
-msgid ""
-"The license has not been activated and its status is stil pending. Please "
-"try again or use another license key."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:466
-msgid "The provided license key is invalid. Please use another license key."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:469
-msgid ""
-"The provided license key does not appear to be valid. Please use another "
-"license key."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:473
-msgid ""
-"An active license is required to update the plugin. Please provide a valid "
-"license key in Plugins > Installed Plugins."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:475
-msgid ""
-"An active license is required to update the theme. Please provide a valid "
-"license key in Appearence > Theme License."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:481
-msgid ""
-"An unexpected error has occured. Please try again. If the problem persists, "
-"please contact the author of the plugin."
-msgstr ""
-
-#: lib/wp-package-updater/class-wp-package-updater.php:483
-msgid ""
-"An unexpected error has occured. Please try again. If the problem persists, "
-"please contact the author of the theme."
-msgstr ""
-
-#: lib/wp-package-updater/templates/license-form.php:6
-msgid "Current license key:"
-msgstr ""
-
-#: lib/wp-package-updater/templates/license-form.php:9
-msgid "License key to change:"
-msgstr ""
-
-#: rem-add-to-wishlist.php:58
-msgid "Agents Wishlist"
-msgstr ""
-
-#: rem-add-to-wishlist.php:89 rem-add-to-wishlist.php:90
+#: rem-wishlist.php:201
+#: rem-wishlist.php:202
 msgid "Your wishlist is empty."
 msgstr ""
 
-#: rem-add-to-wishlist.php:91
+#: rem-wishlist.php:203
 msgid "Already Added"
 msgstr ""
 
-#: rem-add-to-wishlist.php:92
+#: rem-wishlist.php:204
 msgid "Property already added."
 msgstr ""
 
-#: rem-add-to-wishlist.php:163
-msgid "Email for "
+#. translators: 1: selected, 2: all
+#: rem-wishlist.php:214
+msgid "%1$d of %2$d selected"
 msgstr ""
 
-#: rem-add-to-wishlist.php:206
-msgid "Wishlist"
+#. translators: 1: selected, 2: all
+#: rem-wishlist.php:215
+msgid "Ask about 1 property"
 msgstr ""
 
-#: rem-add-to-wishlist.php:220
-msgid "Add to Wishlist Button Title"
+#. translators: %d: number of properties
+#: rem-wishlist.php:217
+msgid "Ask about %d properties"
 msgstr ""
 
-#: rem-add-to-wishlist.php:221
-msgid "Provide button title text. Default value is \"Add to wishlist\""
+#. translators: %d: number of properties
+#: rem-wishlist.php:218
+msgid "Select a property first"
 msgstr ""
 
-#: rem-add-to-wishlist.php:227
-msgid "Remove form wishlist button"
+#: rem-wishlist.php:219
+msgid "Your message goes to 1 agent, with a link to each property you selected."
 msgstr ""
 
-#: rem-add-to-wishlist.php:228
-msgid "Provide button title text. Default value is \"Remove form wishlist\""
+#. translators: %d: number of agents
+#: rem-wishlist.php:221
+msgid "Your message goes to %d agents, with a link to each property you selected."
 msgstr ""
 
-#: rem-add-to-wishlist.php:234
-msgid "Added Heading"
+#. translators: %d: number of agents
+#: rem-wishlist.php:222
+msgid "Select at least one property to send a message."
 msgstr ""
 
-#: rem-add-to-wishlist.php:235
-msgid "Provide heading text. Default  value is \"Added\"."
+#: rem-wishlist.php:223
+msgid "Sending..."
 msgstr ""
 
-#: rem-add-to-wishlist.php:241
-msgid "Added Description"
+#: rem-wishlist.php:224
+msgid "Your message was sent."
 msgstr ""
 
-#: rem-add-to-wishlist.php:242
-msgid ""
-"Provide Description text.Default value is \"Property added into wishlist\""
+#: rem-wishlist.php:225
+msgid "Your message was not sent. Please try again."
 msgstr ""
 
-#: rem-add-to-wishlist.php:248
-msgid "Remove Heading"
+#. translators: %s: property titles
+#: rem-wishlist.php:227
+msgid "Your message was not sent for: %s. Please try again."
 msgstr ""
 
-#: rem-add-to-wishlist.php:249
-msgid "Provide heading text. Default value is \"Removed\""
+#: rem-wishlist.php:257
+msgid "bed"
+msgid_plural "beds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: rem-wishlist.php:259
+msgid "bath"
 msgstr ""
 
-#: rem-add-to-wishlist.php:255
-msgid "Remove Description"
+#: rem-wishlist.php:259
+msgid "baths"
 msgstr ""
 
-#: rem-add-to-wishlist.php:256
-msgid ""
-"Provide Description text. Default value is \"Property removed from wishlist\""
+#: rem-wishlist.php:325
+msgid "Property"
 msgstr ""
 
-#: rem-add-to-wishlist.php:262
-msgid "Inquiry form heading"
+#: rem-wishlist.php:326
+#: templates/wishlist-cards.php:23
+#: templates/wishlist.php:47
+msgid "Name"
 msgstr ""
 
-#: rem-add-to-wishlist.php:263
-msgid "Provide form heading text. Default value is \"Contact Agents\""
+#: rem-wishlist.php:326
+#: templates/wishlist-cards.php:24
+#: templates/wishlist.php:52
+msgid "Email"
 msgstr ""
 
-#: rem-add-to-wishlist.php:269
-msgid "Heading text to without selected property"
+#: rem-wishlist.php:326
+msgid "Phone"
 msgstr ""
 
-#: rem-add-to-wishlist.php:270
-msgid ""
-"Provide alert heading text to form submit without any property selected. "
-"Default value is \"Empty\""
+#. translators: 1: property title, 2: Sent or Fail
+#: rem-wishlist.php:353
+msgid "Email for %1$s %2$s"
 msgstr ""
 
-#: rem-add-to-wishlist.php:276
-msgid "Description text to without selected property."
+#: rem-wishlist.php:420
+msgid "Wishlist Page Layout"
 msgstr ""
 
-#: rem-add-to-wishlist.php:277
-msgid ""
-"Provide alert description text to form submit without any property selected. "
-"Default value is \"Please select properties to contact\""
+#: rem-wishlist.php:422
+msgid "Table"
+msgstr ""
+
+#: rem-wishlist.php:423
+msgid "Property Cards"
+msgstr ""
+
+#: rem-wishlist.php:426
+msgid "Cards show a large photo, the price and key facts. You can also use"
+msgstr ""
+
+#: rem-wishlist.php:432
+msgid "Message After Adding or Removing"
+msgstr ""
+
+#: rem-wishlist.php:434
+msgid "Small message with Undo"
+msgstr ""
+
+#: rem-wishlist.php:435
+msgid "Popup"
+msgstr ""
+
+#: rem-wishlist.php:438
+msgid "The small message does not cover the page."
+msgstr ""
+
+#: rem-wishlist.php:444
+msgid "Wishlist Page URL"
+msgstr ""
+
+#: rem-wishlist.php:445
+msgid "Link of the shortcode that shows a heart with the number of saved properties."
+msgstr ""
+
+#: rem-wishlist.php:451
+msgid "Browse Properties URL"
+msgstr ""
+
+#: rem-wishlist.php:452
+msgid "Shows a Browse properties button when the wishlist is empty."
+msgstr ""
+
+#: rem-wishlist.php:458
+msgid "Card Badge Field"
+msgstr ""
+
+#: rem-wishlist.php:460
+msgid "Name of the field on the photo of a card."
+msgstr ""
+
+#: rem-wishlist.php:466
+msgid "Card Facts Fields"
+msgstr ""
+
+#: rem-wishlist.php:468
+msgid "Comma separated list of field names below the price of a card."
+msgstr ""
+
+#: rem-wishlist.php:474
+msgid "Card Location Field"
+msgstr ""
+
+#: rem-wishlist.php:476
+msgid "Name of the field below the title of a card."
+msgstr ""
+
+#. translators: %s: property title
+#: templates/wishlist-card.php:21
+msgid "Select %s"
+msgstr ""
+
+#. translators: %s: agent name
+#: templates/wishlist-card.php:33
+msgid "Agent: %s"
+msgstr ""
+
+#. translators: %s: property title
+#: templates/wishlist-card.php:36
+msgid "Remove %s"
+msgstr ""
+
+#. translators: %s: property title
+#: templates/wishlist-card.php:36
+#: templates/wishlist-single-row.php:31
+msgid "Remove"
 msgstr ""
 
 #: templates/wishlist-menu-page.php:11
@@ -267,58 +230,53 @@ msgstr ""
 msgid "Wishlisted Properties"
 msgstr ""
 
+#: templates/wishlist-cards.php:14
 #: templates/wishlist.php:7
-msgid "Thumbnail"
-msgstr ""
-
 #: templates/wishlist.php:8
-msgid "Title"
+msgid "Select all"
 msgstr ""
 
-#: templates/wishlist.php:9
-msgid "Type"
+#: templates/wishlist-cards.php:21
+msgid "Ask about these properties"
 msgstr ""
 
-#: templates/wishlist.php:10
-msgid "Actions"
+#: templates/wishlist-cards.php:25
+msgid "Phone (optional)"
 msgstr ""
 
-#: templates/wishlist.php:28
-msgid "Name"
-msgstr ""
-
-#: templates/wishlist.php:33
-msgid "Email"
-msgstr ""
-
-#: templates/wishlist.php:38
-msgid "Phone No."
-msgstr ""
-
-#: templates/wishlist.php:43
+#: templates/wishlist-cards.php:26
+#: templates/wishlist.php:62
 msgid "Message"
 msgstr ""
 
-#: templates/wishlist.php:49
+#: templates/wishlist-cards.php:33
+msgid "No favorites yet"
+msgstr ""
+
+#: templates/wishlist-cards.php:34
+msgid "Select the heart on any property to save it here. You can then ask about several properties in one message."
+msgstr ""
+
+#: templates/wishlist-cards.php:39
+msgid "Ask about these"
+msgstr ""
+
+#: templates/wishlist.php:13
+msgid "Thumbnail"
+msgstr ""
+
+#: templates/wishlist.php:17
+msgid "Title"
+msgstr ""
+
+#: templates/wishlist.php:29
+msgid "Actions"
+msgstr ""
+
+#: templates/wishlist.php:57
+msgid "Phone No."
+msgstr ""
+
+#: templates/wishlist.php:68
 msgid "Send"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-msgid "REM - Wishlist"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-msgid "https://webcodingplace.com/add-to-wish-list-real-estate-manager/"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid "Add properties into wishlist and then bulk contact."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "WebCodingPlace"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://webcodingplace.com/"
 msgstr ""
